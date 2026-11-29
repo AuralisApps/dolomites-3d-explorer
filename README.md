@@ -1,0 +1,3 @@
+# Dolomites 3D Explorer — prototype
+Upload index.html and terrain.bin to a public GitHub repository, enable Pages from main / root. Embed the resulting HTTPS URL in Wix. Do not open index.html via file://; use a local HTTP server (python -m http.server 8000) or GitHub Pages.
+Terrain derived from Copernicus DEM GLO-30 (two supplied tiles), resampled to 650×650, bounds 11.70–12.62 E, 46.22–46.85 N. Contains modified Copernicus DEM data. Three.js loaded from jsDelivr. POI coordinates and elevations are approximate and require verification before public release; terrain colors are elevation-based, not land cover. Lakes are labels only. English prototype, not a navigation tool. Browser rendering has not been tested.
